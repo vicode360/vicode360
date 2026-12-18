@@ -28,7 +28,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Publish changed stats
         run: |
-          git add -- assets/profile.svg assets/profile-mobile.svg
+          git add -- assets/dark.svg assets/dark-mobile.svg
           if git diff --cached --quiet; then
             echo "Profile is up to date."
             exit 0

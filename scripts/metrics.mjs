@@ -99,7 +99,7 @@ function render({ repos, commits, languages }, mobile) {
 
 async function update(stats) {
   for (const mobile of [false,true]) {
-    const file = new URL('../assets/profile'+(mobile?'-mobile':'')+'.svg', import.meta.url)
+    const file = new URL('../assets/dark'+(mobile?'-mobile':'')+'.svg', import.meta.url)
     const source = await readFile(file,'utf8')
     const marker = /<!-- stats -->[\s\S]*?<!-- \/stats -->/
     if (!marker.test(source)) throw Error('Missing stats section')
