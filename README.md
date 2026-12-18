@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 700px)" srcset="./assets/profile-mobile.svg">
-  <img src="./assets/profile.svg" width="100%" alt="Pixel art lake at dusk. Rust, C, TypeScript, JavaScript, React, Tauri, Tailwind CSS and Git. Public activity and most used languages.">
+  <source media="(max-width: 700px)" srcset="./assets/profile-mobile.svg?v=2">
+  <img src="./assets/profile.svg?v=2" width="100%" alt="Pixel art lake at dusk. Rust, C, TypeScript, JavaScript, React, Tauri, Tailwind CSS and Git. Public activity and most used languages.">
 </picture>
 
 <p align="center">
