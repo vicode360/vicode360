@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://github.com/vicode360/atlas-disk"><strong>Atlas</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/vicode360/macleaner"><strong>Macleaner</strong></a>
+  <a href="https://github.com/vicode360/docklyrics"><strong>DockLyrics</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/vicode360/optimizer"><strong>Optimizer</strong></a>
 </p>
