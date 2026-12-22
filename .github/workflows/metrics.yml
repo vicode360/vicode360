@@ -20,11 +20,11 @@ jobs:
         if: ${{ success() || failure() }}
         uses: lowlighter/metrics@latest
         with:
-          filename: assets/metrics-general.svg
+          filename: assets/metrics-profile.svg
           token: ${{ secrets.METRICS_TOKEN }}
           committer_token: ${{ github.token }}
           output_action: commit
-          committer_message: "chore(metrics): update general infographic"
+          committer_message: "chore(metrics): update profile infographic"
           plugins_errors_fatal: yes
           retries: 1
           retries_delay: 15
@@ -32,7 +32,7 @@ jobs:
           base: header
           base_indepth: yes
           config_timezone: America/Sao_Paulo
-          config_order: base.header, isocalendar, languages, notable, topics
+          config_order: base.header, isocalendar, languages, notable
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
           plugin_languages: yes
@@ -43,19 +43,23 @@ jobs:
           plugin_languages_ignored: html, css, shell, batchfile, powershell, dockerfile, makefile
           plugin_notable: yes
           plugin_notable_from: all
-          plugin_topics: yes
-          plugin_topics_mode: icons
-          plugin_topics_limit: 0
+          extras_css: |
+            svg { font-size: 15.5px !important; color: #8b949e !important; }
+            h1 { font-size: 22px !important; }
+            h2 { font-size: 18px !important; }
+            h3 { font-size: 15.5px !important; }
+            .field.language.details small { color: #8b949e !important; font-size: 13px !important; }
+            .contribution.organization { font-size: 13.5px !important; }
 
       - name: Activity, Follow-up & Repositories
         if: ${{ success() || failure() }}
         uses: lowlighter/metrics@latest
         with:
-          filename: assets/metrics-activity.svg
+          filename: assets/metrics-stats.svg
           token: ${{ secrets.METRICS_TOKEN }}
           committer_token: ${{ github.token }}
           output_action: commit
-          committer_message: "chore(metrics): update activity infographic"
+          committer_message: "chore(metrics): update stats infographic"
           plugins_errors_fatal: yes
           retries: 1
           retries_delay: 15
@@ -67,3 +71,9 @@ jobs:
           plugin_followup_sections: repositories, user
           plugin_repositories: yes
           plugin_repositories_featured: vicode360/atlas-disk, vicode360/docklyrics, vicode360/optimizer
+          extras_css: |
+            svg { font-size: 15.5px !important; color: #8b949e !important; }
+            h1 { font-size: 22px !important; }
+            h2 { font-size: 18px !important; }
+            h3 { font-size: 15.5px !important; }
+            .field { font-size: 15px !important; }

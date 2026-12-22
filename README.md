@@ -6,8 +6,8 @@
 > - [x] [`devsync`](https://github.com/vicode360/devsync) — team coordination with Discord, Git and Codex for Windows
 > - [x] [`optimizer`](https://github.com/vicode360/optimizer) — TypeScript workflow & system utility
 
-[<img align="left" width="390" alt="General metrics" src="./assets/metrics-general.svg">](#)
-[<img align="right" width="390" alt="GitHub activity, follow-up and featured repositories" src="./assets/metrics-activity.svg">](#)
+[<img align="left" width="49%" alt="General metrics" src="./assets/metrics-profile.svg">](#)
+[<img align="right" width="49%" alt="GitHub activity, follow-up and featured repositories" src="./assets/metrics-stats.svg">](#)
 
 <br clear="both"/>
 
