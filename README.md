@@ -7,7 +7,7 @@
 > - [x] [`optimizer`](https://github.com/vicode360/optimizer) — TypeScript workflow & system utility
 
 [<img align="left" width="390" alt="General metrics" src="./assets/metrics-general.svg">](#)
-[<img align="right" width="390" alt="Achievements, coding habits and recent activity" src="./assets/metrics-activity.svg">](#)
+[<img align="right" width="390" alt="GitHub activity, follow-up and featured repositories" src="./assets/metrics-activity.svg">](#)
 
 <br clear="both"/>
 
