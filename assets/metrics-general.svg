@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="120" viewBox="0 0 480 120" role="img" aria-label="General metrics placeholder">
+  <rect x="1" y="1" width="478" height="118" rx="8" fill="none" stroke="#8b949e" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="240" y="52" text-anchor="middle" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600">General metrics</text>
+  <text x="240" y="74" text-anchor="middle" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5">Waiting for Metrics workflow run (METRICS_TOKEN secret)</text>
+</svg>

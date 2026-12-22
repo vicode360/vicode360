@@ -1,14 +1,15 @@
-<picture>
-  <source media="(max-width: 700px)" srcset="./assets/dark-mobile.svg">
-  <img src="./assets/dark.svg" width="100%" alt="Pixel art lake at dusk. Rust, C, TypeScript, JavaScript, React, Tauri, Tailwind CSS and Git. Public activity and most used languages.">
-</picture>
+> Hi, I'm **Victor Iorio** (`@vicode360`) — CS student building fast desktop tools in Rust & TypeScript.
+>
+> Currently building & contributing to:
+> - [x] [`atlas-disk`](https://github.com/vicode360/atlas-disk) — interactive disk map for Windows & macOS written in Rust + egui
+> - [x] [`docklyrics`](https://github.com/vicode360/docklyrics) — synchronized lyrics island for the rustyfiles Dock (Spotify, Apple Music, YouTube Music)
+> - [x] [`devsync`](https://github.com/vicode360/devsync) — team coordination with Discord, Git and Codex for Windows
+> - [x] [`optimizer`](https://github.com/vicode360/optimizer) — TypeScript workflow & system utility
+> - [ ] [`gelenmedya/rustyfiles`](https://github.com/gelenmedya/rustyfiles/pulls?q=is%3Apr+author%3Avicode360) — open-source contributions to the Rust file manager & Dock
 
-<p align="center">
-  <a href="https://github.com/vicode360/atlas-disk"><strong>Atlas</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/vicode360/docklyrics"><strong>DockLyrics</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/vicode360/optimizer"><strong>Optimizer</strong></a>
-</p>
+[<img align="left" width="390" alt="General metrics" src="./assets/metrics-general.svg">](#)
+[<img align="right" width="390" alt="Achievements, coding habits and recent activity" src="./assets/metrics-activity.svg">](#)
 
-<!-- Icons by Devicon (MIT). JetBrains Mono Nerd Font (OFL). See assets for licenses. -->
+<br clear="both"/>
+
+<sub>Infographics generated with [lowlighter/metrics](https://github.com/lowlighter/metrics)</sub>
