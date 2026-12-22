@@ -1,4 +1,4 @@
-> Hi, I'm **Victor Iorio** (`@vicode360`) — CS student building fast desktop tools in Rust & TypeScript.
+> Hi, I'm **Victor Iorio** (`@vicode360`) | Computer Science student building fast desktop tools in Rust & TypeScript.
 >
 > Currently building & contributing to:
 > - [x] [`atlas-disk`](https://github.com/vicode360/atlas-disk) — interactive disk map for Windows & macOS written in Rust + egui
