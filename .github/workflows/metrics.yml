@@ -26,6 +26,8 @@ jobs:
           output_action: commit
           committer_message: "chore(metrics): update general infographic"
           plugins_errors_fatal: yes
+          retries: 1
+          retries_delay: 15
           user: vicode360
           base: header
           base_indepth: yes
@@ -55,6 +57,8 @@ jobs:
           output_action: commit
           committer_message: "chore(metrics): update activity infographic"
           plugins_errors_fatal: yes
+          retries: 1
+          retries_delay: 15
           user: vicode360
           base: activity, community, repositories
           config_timezone: America/Sao_Paulo
@@ -62,4 +66,4 @@ jobs:
           plugin_followup: yes
           plugin_followup_sections: repositories, user
           plugin_repositories: yes
-          plugin_repositories_featured: vicode360/atlas-disk, vicode360/docklyrics, vicode360/optimizer, vicode360/devsync
+          plugin_repositories_featured: vicode360/atlas-disk, vicode360/docklyrics, vicode360/optimizer
