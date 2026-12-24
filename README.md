@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/victor.svg" width="100%" alt="Victor">
+  <img src="assets/victor.svg" width="100%" alt="Victor — vicode360">
 </p>
 
-Hi, I'm Victor. Here are some of the things I've made.
+Computer Science student building fast native desktop tools in Rust & TypeScript.
 
-### Desktop apps
+### Desktop tools
 
 <p>
   <a href="https://github.com/vicode360/atlas-disk"><img src="assets/cards/atlas.svg" width="272" alt="Atlas: Interactive disk map and cleanup for Windows & macOS (Rust, egui, Tauri)"></a>
@@ -12,14 +12,14 @@ Hi, I'm Victor. Here are some of the things I've made.
   <a href="https://github.com/vicode360/optimizer"><img src="assets/cards/optimizer.svg" width="272" alt="Optimizer: Windows hardware diagnostics and reversible system tuning (Rust, Tauri, React)"></a>
 </p>
 
-### Personal & team projects
+### Collaboration & web
 
 <p>
   <a href="https://github.com/vicode360/devsync"><img src="assets/cards/devsync.svg" width="272" alt="DevSync: Team coordination linking Discord, Git and Codex (JavaScript · private repo)"></a>
   <a href="https://github.com/vicode360/sistema-gefin"><img src="assets/cards/gefin.svg" width="272" alt="GEFIN: Financial management platform with dashboards and reports (Python, Flask, Dash · team)"></a>
 </p>
 
-### School projects
+### University & C
 
 <p>
   <a href="https://github.com/vicode360/AllegroProg2"><img src="assets/cards/allegroprog2.svg" width="272" alt="AllegroProg2: 2D pixel-art RPG with combat, maps and PokeAPI integration (C, Allegro 5)"></a>
