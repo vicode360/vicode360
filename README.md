@@ -10,7 +10,6 @@ Hi, I'm Victor. Here are some of the things I've made.
   <a href="https://github.com/vicode360/atlas-disk"><img src="assets/cards/atlas.svg" width="272" alt="Atlas: Interactive disk map and cleanup for Windows & macOS (Rust, egui, Tauri)"></a>
   <a href="https://github.com/vicode360/docklyrics"><img src="assets/cards/docklyrics.svg" width="272" alt="DockLyrics: Synchronized lyrics island for the rustyfiles Dock (Rust)"></a>
   <a href="https://github.com/vicode360/optimizer"><img src="assets/cards/optimizer.svg" width="272" alt="Optimizer: Windows hardware diagnostics and reversible system tuning (Rust, Tauri, React)"></a>
-  <a href="https://github.com/vicode360/rustyfiles"><img src="assets/cards/rustyfiles.svg" width="272" alt="rustyfiles: Fast file manager with custom DockLyrics integration (Rust, Swift · fork of rustyfiles)"></a>
 </p>
 
 ### Personal & team projects
