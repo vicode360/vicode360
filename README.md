@@ -19,7 +19,7 @@ Computer Science student building fast native desktop tools in Rust & TypeScript
   <a href="https://github.com/vicode360/sistema-gefin"><img src="assets/cards/gefin.svg" width="272" alt="GEFIN: Financial management platform with dashboards and reports (Python, Flask, Dash · team)"></a>
 </p>
 
-### University & C
+### University
 
 <p>
   <a href="https://github.com/vicode360/AllegroProg2"><img src="assets/cards/allegroprog2.svg" width="272" alt="AllegroProg2: 2D pixel-art RPG with combat, maps and PokeAPI integration (C, Allegro 5)"></a>
